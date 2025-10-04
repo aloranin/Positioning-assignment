@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Positioning</title>
+<style>
+  .container {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    background-color: lightblue;
+    margin: 50px auto;
+    border: 2px solid black;
+  }
+
+  .word {
+    position: absolute;
+    background-color: yellow;
+    padding: 5px 10px;
+    white-space: nowrap;
+  }
+
+  .top-left {
+    top: 0;
+    left: 0;
+  }
+
+  .top-right {
+    top: 0;
+    right: 0;
+  }
+
+  .bottom-left {
+    bottom: 0;
+    left: 0;
+  }
+
+  .bottom-right {
+    bottom: 0;
+    right: 0;
+  }
+
+  .center {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="word top-left">Top Left</div>
+  <div class="word top-right">Top Right</div>
+  <div class="word bottom-left">Bottom Left</div>
+  <div class="word bottom-right">Bottom Right</div>
+  <div class="word center">Center</div>
+</div>
+
+</body>
+</html>
